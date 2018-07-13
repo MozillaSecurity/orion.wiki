@@ -24,8 +24,9 @@ Used Docker version: `18.03.1-ce`
 
 ## Basic Workflow
 
-![](https://github.com/MozillaSecurity/fuzzos/blob/master/docs/assets/docker.svg)
-
+<p align="center">
+<img src="https://github.com/MozillaSecurity/fuzzos/blob/master/docs/assets/docker.svg">
+</p>
 
 ## Repository Managment
 
