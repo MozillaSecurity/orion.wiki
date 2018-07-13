@@ -15,7 +15,7 @@ Used Docker version: `18.03.1-ce`
 * [Constraints](#constraints)
 * [Credentials](#credentials)
 * [Docker Compose](#docker-compose)
-* [REST API for Docker HUB](#rest-api-for-docker-hub)
+* [REST API for Docker Hub](#rest-api-for-docker-hub)
 * [Personal Registry](#personal-registry)
 * [Security Considerations](#security-considerations)
 * [Tricks](#tricks)
