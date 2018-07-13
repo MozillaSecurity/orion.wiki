@@ -1,5 +1,3 @@
-# Docker Cheat Sheet
-
 Used Docker version: `18.03.1-ce`
 
 ## Table of Contents
