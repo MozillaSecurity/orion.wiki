@@ -99,7 +99,6 @@ docker history python
 * [HEALTHCHECK](https://docs.docker.com/engine/reference/builder/#healthcheck)
 * [CMD](https://docs.docker.com/engine/reference/builder/#cmd)
 * [ENTRYPOINT](https://docs.docker.com/engine/reference/builder/#entrypoint)
-```
 
 ## Build
 
