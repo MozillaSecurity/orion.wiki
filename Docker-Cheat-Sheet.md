@@ -103,7 +103,7 @@ docker history python
 ## Build
 
 ```bash
-docker build --squash -t <repository/name:version> -t <repository/name:latest> .
+docker build --pull --squash -t <repository/name:version> -t <repository/name:latest> .
 ```
 
 ## Publish
