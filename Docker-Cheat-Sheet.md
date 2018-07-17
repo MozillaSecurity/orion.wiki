@@ -140,7 +140,7 @@ docker ps -a -q     # Show only the container IDs.
 #### Stop
 
 ```bash
-docker stop (docker ps -q)
+docker stop $(docker ps -q)
 ```
 
 #### Remove
@@ -150,8 +150,8 @@ docker container prune
 ```
 
 ```bash
-docker rm -v (docker ps -q -f status=exited)
-docker rm -v (docker ps -q -a)
+docker rm -v $(docker ps -q -f status=exited)
+docker rm -v $(docker ps -q -a)
 ```
 
 ## Volumes
@@ -200,7 +200,7 @@ docker volume prune
 ```
 
 ```bash
-docker volume rm (docker volume ls -qf dangling=true)
+docker volume rm $(docker volume ls -qf dangling=true)
 ```
 
 > There are volume drive plugins available for Docker.
