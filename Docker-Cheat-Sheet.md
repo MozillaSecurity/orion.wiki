@@ -498,6 +498,7 @@ docker import - < image.tar
 * https://github.com/bcicen/ctop - Top-like interface for container metrics 
 * https://github.com/spotify/docker-gc - Docker garbage collection of containers and images
 * https://github.com/v2tec/watchtower - Automatically update running Docker containers
+* https://github.com/larsks/dockerize - Create minimal docker images from dynamic ELF binaries
 
 
 ## References
