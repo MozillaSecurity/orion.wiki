@@ -19,6 +19,7 @@ Used Docker version: `18.03.1-ce`
 * [Personal Registry](#personal-registry)
 * [Security Considerations](#security-considerations)
 * [Tricks](#tricks)
+* [Tools](#tools)
 * [References](#references)
 
 
@@ -491,6 +492,13 @@ User:
 ```bash
 docker import - < image.tar
 ```
+
+## Tools
+* https://github.com/docker-slim/docker-slim - Minify and secure Docker containers
+* https://github.com/bcicen/ctop - Top-like interface for container metrics 
+* https://github.com/spotify/docker-gc - Docker garbage collection of containers and images
+* https://github.com/v2tec/watchtower - Automatically update running Docker containers
+
 
 ## References
 * https://docs.docker.com
