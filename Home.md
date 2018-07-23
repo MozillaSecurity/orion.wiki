@@ -1,2 +1,2 @@
-Welcome to the FuzzOS wiki!
+Welcome to the Orion wiki!
 
