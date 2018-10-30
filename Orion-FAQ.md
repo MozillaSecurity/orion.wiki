@@ -36,3 +36,35 @@ or
 docker run -it travisci/ci-<LANGUAGE> /bin/bash
 su - travis
 ```
+
+
+## How to checkout GitHub releases without API token
+
+1) You have an image in which `rg` is available
+
+```
+# shellcheck disable=SC1091
+source ./home/worker/.bashrc
+```
+```
+LATEST_VERSION=$(get_latest_github_release "owner/repo-name")
+```
+
+
+2) You have an image in which "rg" is not available
+
+```
+LATEST_VERSION=$( \
+    curl -sL "https://github.com/<owner/repo-name>/releases/latest" \
+    | grep -o 'tag/[v.0-9]*' \
+    | awk -F/ '{print $2}' \
+    )
+```
+
+In both cases you can then download the latest released version with:
+
+```
+retry curl -LO "https://github.com/<owner/repo-name>/releases/download/$LATEST_VERSION/<archive>.<extension>"
+```
+
+The content of `archive.extension` can be obtained from the GitHub release page.
