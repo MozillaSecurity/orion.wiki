@@ -499,7 +499,7 @@ docker import - < image.tar
 * https://github.com/spotify/docker-gc - Docker garbage collection of containers and images
 * https://github.com/v2tec/watchtower - Automatically update running Docker containers
 * https://github.com/larsks/dockerize - Create minimal docker images from dynamic ELF binaries
-
+* https://labs.play-with-k8s.com - Playground for K8S
 
 ## References
 * https://docs.docker.com
