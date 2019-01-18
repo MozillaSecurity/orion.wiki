@@ -79,7 +79,7 @@ Server: OS/Arch says `linux/amd64`
 docker version
 ```
 
-The output should now show `windows/amd64` for the Docker Server. It is possible to set the Docker Daemon explicitly instead by using the `-SwitchDaemon` parameter.
+The output should now show `windows/amd64` for the Docker Server. It is possible to set the Docker Daemon explicitly instead of using the `-SwitchDaemon` parameter.
 
 ```
 -SwitchLinuxEngine
