@@ -25,6 +25,7 @@ Enable-WindowsOptionalFeature `
 
 ### Download and Install Docker
 
+This will download the latest stable version, alternative you can download and install the [Edge](https://docs.docker.com/docker-for-windows/edge-release-notes/) release by replacing the download URL.
 ```
 Invoke-WebRequest `
     -UseBasicParsing `
