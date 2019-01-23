@@ -1,6 +1,6 @@
 # Docker on Windows
 
-> **NOTE**: Skip the next two steps if you plan to run Windows native containers without Hyper-V and your Windows 10 version is >=1809.
+> **NOTE**: Skip the next two steps if you plan to run Windows native containers without Hyper-V and your Windows 10 version is >=1809. If the update is not yet reachable through Windows Update [Media Creation Tool 2019](https://go.microsoft.com/fwlink/?LinkId=691209) to perform the Upgrade.
 
 ### Validate Hyper-V and Containers Windows 10 Features are Enabled
 
