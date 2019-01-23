@@ -1,6 +1,6 @@
 # Docker on Windows
 
-> Note: Skip the next two steps if you plan to run Windows native containers without Hyper-V and your Windows 10 version is >=1809.
+> **NOTE**: Skip the next two steps if you plan to run Windows native containers without Hyper-V and your Windows 10 version is >=1809.
 
 ### Validate Hyper-V and Containers Windows 10 Features are Enabled
 
@@ -89,7 +89,7 @@ The output should now show `windows/amd64` for the Docker Server. It is possible
 -SwitchWindowsEngine
 ```
 
-> Note: If you performed this step because you wanted to run native Windows containers without Hyper-V then you need to enable Hyper-V first to switch to the Linux Engine.
+> **NOTE**: If you performed this step because you wanted to run native Windows containers without Hyper-V then you need to enable Hyper-V first to switch to the Linux Engine.
 
 ### Run Mircosoft NanoServer
 
