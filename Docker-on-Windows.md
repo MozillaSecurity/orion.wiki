@@ -97,7 +97,7 @@ The output should now show `windows/amd64` for the Docker Server. It is possible
 docker run -it microsoft/nanoserver cmd
 ```
 
-If you run Windows 10 with a version >= 1809 you must use process isolation for building and running the container. It is also required that the Windows version must match the Windows version running in the client container.
+If you run Windows 10 with a version >= 1809 you must use process isolation for building and running the container. It is also required that the host Windows version must match the Windows version running in the client container.
 
 ```
 docker run --isolation=process -it mcr.microsoft.com/windows/nanoserver:1809
