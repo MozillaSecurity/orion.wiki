@@ -102,3 +102,8 @@ If you run Windows 10 with a version >= 1809 you must use process isolation for 
 ```
 docker run --isolation=process -it mcr.microsoft.com/windows/nanoserver:1809
 ```
+
+### Recommendation
+
+Add `"experimental": true` to `%programdata%\docker\config\daemon.json`
+
