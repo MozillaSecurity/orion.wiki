@@ -1,4 +1,4 @@
-### Orion
+### Help and Support Pages
 
 * [Add a new Service](https://github.com/MozillaSecurity/orion/wiki/Add-a-new-Service)
 * [Architecture](https://github.com/MozillaSecurity/orion/wiki/Architecture)
