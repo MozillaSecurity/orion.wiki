@@ -1,7 +1,7 @@
 In order to let TravisCI build an image from your Dockerfile you must run the following steps:
 
 1) Create a directory `mynewservice` with the Dockerfile and optional recipes - preferably in a sub-folder named `recipes`.
-2) Build the image locally and verify it passes the linting tests of your recipes, Dockerfile and passes the container tests which you provided for your container.
+2) **Recommended**: Build the image locally and verify it passes the linting tests of your recipes, Dockerfile and passes the container tests which you provided for your container.
 3) Add your new service to the `env.matrix` in the [.travis.yml](https://github.com/MozillaSecurity/orion/blob/master/.travis.yml#L32)
 
 ```yaml
