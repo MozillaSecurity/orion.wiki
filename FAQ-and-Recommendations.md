@@ -24,7 +24,7 @@ If you are using a `pro` account attach `-pro` and if your repository is not `mo
 You can obtain the individual Docker image identifier [here](https://docs.travis-ci.com/user/common-build-problems/#running-a-container-based-docker-image-locally).
 
 ```bash
-docker run --name travis -dit travisci/ci-garnet:packer-1512502276-986baf0 /sbin/init
+docker run --name travis -dit travisci/ci-garnet:packer-1515445631-7dfb2e1 /sbin/init
 docker exec -it travis bash -li
 su - travis
 git clone https://github.com/mozillasecurity/XXX
