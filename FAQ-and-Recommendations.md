@@ -82,12 +82,23 @@ It is also possible to let PWD point to your `docker-compose` configuration and 
 
 Keep in mind that this is only for testing purpose and to read their motd.
 
-### Purge useless data
-
-Images which inherit from FuzzOS can call `$HOME/.bin/cleanup.sh` (defined in `recipe/cleanup.sh` of FuzzOS) after installation routines of i.e `apt-get` to trigger some common cleanup routines.
-
 ### Exit traps
 
 Example use case: Disabling AWS EC2 Pools in FuzzManager
 
 `source ~/.common.sh` contains the function `disable-ec2-pool` which needs the instance id as parameter. You can create a trap EXIT function to make sure this call is guranteed even if the scripts aborts due to errors. See [setup.sh](https://github.com/MozillaSecurity/orion/blob/master/services/libfuzzer/setup.sh#L8) for LibFuzzer.
+
+### Data
+
+#### Purge useless data
+
+Images which inherit from FuzzOS can call `$HOME/.bin/cleanup.sh` (defined in `recipe/cleanup.sh` of FuzzOS) after installation routines of i.e `apt-get` to trigger some common cleanup routines.
+
+
+#### Copy files from an image to the host
+
+```
+docker create -ti --name foo IMAGE_NAME
+docker cp foo:/src/ /dst/
+docker rm -fv foo
+```
