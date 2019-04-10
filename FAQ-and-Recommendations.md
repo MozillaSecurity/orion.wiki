@@ -98,7 +98,7 @@ Images which inherit from FuzzOS can call `$HOME/.bin/cleanup.sh` (defined in `r
 #### Copy files from an image to the host
 
 ```
-docker create -ti --name foo IMAGE_NAME
+docker create --name foo -it IMAGE_NAME
 docker cp foo:/src/ /dst/
 docker rm -fv foo
 ```
