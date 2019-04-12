@@ -10,7 +10,7 @@ sudo apt-get install -y docker-ce
 sudo usermod -aG docker $USER
 ```
 
-Add experimental features
+Add experimental features:
 
 ```bash
 echo $'{\n    "experimental": true\n}' | sudo tee -a /etc/docker/daemon.json
