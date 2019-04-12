@@ -47,7 +47,7 @@ docker run --rm -it multiarch/alpine:arm64-edge /bin/sh
 
 ### Create the Dockerfiles for AMD64 and ARM64
 
-This is similar of running Linux containers on OSX with default xhyve virtualization.
+This is similar of running Linux containers on OSX with default [xhyve](https://github.com/machyve/xhyve) virtualization.
 
 **Requirements**
 
@@ -109,7 +109,7 @@ for arch in amd64 arm64; do
 done
 ```
 
-Inspect which architecture the image uses
+### Inspect which architecture the image uses
 
 ```bash
 $ docker image inspect posidron/core:arm64-latest --format '{{.Os}} {{.Architecture}}'
