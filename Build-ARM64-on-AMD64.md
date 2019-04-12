@@ -15,10 +15,16 @@ Add experimental features:
 ```bash
 echo $'{\n    "experimental": true\n}' | sudo tee -a /etc/docker/daemon.json
 mkdir -p ~/.docker && echo $'{\n    "experimental": enabled\n}' | sudo tee -a ~/.docker/daemon.json
+```
 
+Restart the Docker daemon
+```bash
 sudo systemctl daemon-reload
-sudo service docker restart
+sudo systemctl restart docker
+```
 
+Login to your Docker Hub account
+```
 sudo docker login
 ```
 
