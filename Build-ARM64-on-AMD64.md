@@ -199,7 +199,7 @@ docker build --no-cache --build-arg IMAGE=posidron/core:arm64-latest -t fuzzos .
 docker build --no-cache --build-arg IMAGE=posidron/core:amd64-latest -t fuzzos .
 ```
 
-Proceed with creating a manifest for the new child image.
+Proceed with creating a manifest for the new child image similar to `posidron/core` but for `posidron/fuzzos` in this case.
 
 
 ### References
