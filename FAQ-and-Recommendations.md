@@ -21,21 +21,7 @@ If you are using a `pro` account attach `-pro` and if your repository is not `mo
 
 ### Debug with Travis CI
 
-You can obtain the individual Docker image identifier [here](https://docs.travis-ci.com/user/common-build-problems/#running-a-container-based-docker-image-locally).
-
-```bash
-docker run --name travis -dit travisci/ci-garnet:packer-1515445631-7dfb2e1 /sbin/init
-docker exec -it travis bash -li
-su - travis
-git clone https://github.com/mozillasecurity/XXX
-```
-
-or
-
-```bash
-docker run -it travisci/ci-<LANGUAGE> /bin/bash
-su - travis
-```
+The Docker container based approach is officially deprecated and does not work anymore. Please take a look [here](https://docs.travis-ci.com/user/running-build-in-debug-mode/) for the recommended alternative.
 
 ### Checkout GitHub releases without API token
 
