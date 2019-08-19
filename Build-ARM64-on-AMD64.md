@@ -14,7 +14,7 @@ Add experimental features:
 
 ```bash
 echo $'{\n    "experimental": true\n}' | sudo tee -a /etc/docker/daemon.json
-mkdir -p ~/.docker && echo $'{\n    "experimental": enabled\n}' | sudo tee -a ~/.docker/daemon.json
+mkdir -p ~/.docker && echo $'{\n    "experimental": enabled\n}' | sudo tee -a ~/.docker/config.json
 ```
 
 Restart the Docker daemon
