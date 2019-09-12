@@ -137,7 +137,7 @@ NAME=core
 docker manifest create \
   $USER/$NAME:latest \
   $USER/$NAME:amd64-latest \
-  $USER/$NAME:arm64-latest \
+  $USER/$NAME:arm64-latest
 ```
 ```bash
 docker manifest annotate $USER/$NAME:latest $USER/$NAME:arm64-latest --os linux --arch arm64 --variant v8
