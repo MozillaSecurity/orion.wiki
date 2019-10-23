@@ -13,8 +13,8 @@ sudo usermod -aG docker $USER
 Add experimental features:
 
 ```bash
-echo $'{\n    "experimental": true\n}' | sudo tee /etc/docker/daemon.json
-mkdir -p ~/.docker && echo $'{\n    "experimental": enabled\n}' | sudo tee ~/.docker/config.json
+echo '{\n    "experimental": true\n}' | sudo tee /etc/docker/daemon.json
+mkdir -p ~/.docker && echo '{\n    "experimental": enabled\n}' | sudo tee ~/.docker/config.json
 ```
 
 Restart the Docker daemon
